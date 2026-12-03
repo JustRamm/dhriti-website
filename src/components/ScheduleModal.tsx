@@ -105,7 +105,7 @@ export function ScheduleModal({ isOpen, onOpenChange, onSelectActivity }: Schedu
                                         className="flex items-center gap-2 bg-[#FFD700] text-[#800020] px-3 py-1 rounded-full text-[10px] font-black tracking-widest uppercase"
                                     >
                                         <Sparkles className="w-3 h-3" />
-                                        Dhriti 2026
+                                        Dhriti 2027
                                     </motion.div>
                                     <h3 className="text-4xl md:text-6xl font-black tracking-tight leading-none italic">
                                         Festival Schedule

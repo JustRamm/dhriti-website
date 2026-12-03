@@ -132,7 +132,7 @@ export function Navbar({ onOpenVolunteer }: NavbarProps) {
                                                     <a href="#" className="text-[#800020]/60 hover:text-[#D4AF37] transition-colors" aria-label="Send us an email"><Mail className="w-5 h-5" /></a>
                                                 </div>
                                                 <div className="text-right">
-                                                    <p className="text-[#D4AF37] text-xs font-serif italic font-bold">February 14, 2026</p>
+                                                    <p className="text-[#D4AF37] text-xs font-serif italic font-bold">February 14, 2027</p>
                                                     <p className="text-[#800020]/40 text-[10px] mt-1 font-medium">Kerala, India</p>
                                                 </div>
                                             </div>

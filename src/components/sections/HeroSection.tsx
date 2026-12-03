@@ -22,7 +22,7 @@ export function HeroSection({ onOpenRegistration }: HeroSectionProps) {
 
     useEffect(() => {
         const calculateTimeLeft = () => {
-            const difference = +new Date("2026-02-14") - +new Date();
+            const difference = +new Date("2027-02-14") - +new Date();
             if (difference > 0) {
                 setTimeLeft({
                     days: Math.floor(difference / (1000 * 60 * 60 * 24)),
@@ -224,7 +224,7 @@ export function HeroSection({ onOpenRegistration }: HeroSectionProps) {
 
                     <div className="flex items-center justify-center gap-3 text-white/90 text-lg md:text-2xl mt-8 md:mt-12">
                         <Sparkles className="w-5 h-5 md:w-6 md:h-6 text-[#D4AF37]" />
-                        <span>February 14, 2026</span>
+                        <span>February 14, 2027</span>
                         <Sparkles className="w-5 h-5 md:w-6 md:h-6 text-[#D4AF37]" />
                     </div>
 

@@ -1,4 +1,4 @@
-export const SURPRISE_REVEAL_DATE = new Date('2026-02-14T12:00:00');
+export const SURPRISE_REVEAL_DATE = new Date('2027-02-14T12:00:00');
 
 export const ACTIVITIES_DATA = [
     {

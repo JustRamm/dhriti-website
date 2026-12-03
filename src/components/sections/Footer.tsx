@@ -15,7 +15,7 @@ export function Footer() {
 
                 {/* Copyright info - Clean and Simple */}
                 <div className="flex flex-col md:flex-row items-center gap-2 md:gap-6 text-xs text-white/50 font-medium tracking-widest uppercase">
-                    <p>&copy; 2026 Mind Empowered</p>
+                    <p>&copy; 2027 Mind Empowered</p>
                     <span className="hidden md:block w-1 h-1 bg-[#D4AF37]/50 rounded-full" />
                     <p>Kerala, India</p>
                 </div>
